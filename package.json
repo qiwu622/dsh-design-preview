@@ -1,0 +1,50 @@
+{
+  "name": "dsh-design-preview",
+  "version": "1.0.0",
+  "description": "DSH 增强版设计预览插件：无框左右悬浮画廊、放大多视口对比、元素点选批注、原地静默换风格与保留单选局部刷新、流式长代码适配及浅/深色主题原生融合",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "design-preview",
+    "ui-preview",
+    "frontend-design"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qiwu622/dsh-design-preview.git"
+  },
+  "homepage": "https://github.com/qiwu622/dsh-design-preview#readme",
+  "bugs": {
+    "url": "https://github.com/qiwu622/dsh-design-preview/issues"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.1.7-rc.1"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ],
+      "platform": "web"
+    }
+  },
+  "license": "MIT"
+}

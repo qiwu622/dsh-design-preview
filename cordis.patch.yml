@@ -1,0 +1,5 @@
+# dsh-design-preview — DSH bundle patch
+# Independent plugin stored in ~/.dsh/plugins/dsh-design-preview so DSH app updates never overwrite it.
+- insert:
+    - id: dsh-design-preview
+      name: dsh-design-preview
